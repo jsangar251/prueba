@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosas</title>
+
+    <style>
+        .aa {
+
+            color: aqua;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="algo">Cosas</div>
+    <button>Click me</button>
+    
+    <script>
+        let a = 0;
+
+        num = 9.4;
+
+        let descripcion = "Hola mundo";
+        let inicial = '1';
+        const nombreCompleto = 'sfsdfs';
+
+        let booleano = true;
+
+
+        switch (inicial) {
+            case 0:
+                //sfsf
+                break;
+            case 1:
+                //ssdfsf
+                break;
+            default:
+                //sdgffs
+        }
+
+        const numeros = [10, 20, 30, 40];
+
+        numeros.push(80)
+        numeros.push(100)
+        let esta2 = false;
+
+        let b = 9;
+        print(b);
+        console.log(b);
+
+        /*
+        for (let i = 0; i < numeros.length && !esta2; i+=2) {
+            for (let j = 0; i < numeros.length && !esta2; i+=2) {
+            }
+        }*/
+/*
+        for (let i = 0; i < numeros.length; i++) {
+            if (i % 2 === 0)
+                console.log(numeros[i]);
+        }*/
+
+        const numeros2 = [1, 2, 3, 4];
+        const numeros3 = ['a', 'b', 'c', 'd'];
+
+        printEvenIndex(numeros);
+        printEvenIndex(numeros2);
+        printEvenIndex(numeros3);
+
+
+        function printEvenIndex(items) {
+            items.push(89)
+
+            for (let i = 0; i < items.length; i+=2) {
+                console.log(items[i]);
+            }
+        }
+
+        function print(item) {
+            item = 0;
+            console.log(item);
+        }
+
+        /*
+        for (let item of numeros) {
+           console.log(item); 
+        }
+
+        console.log(esta2);*/
+
+        const elemento = document.querySelector('.algo');
+
+        if (elemento) {
+            elemento.innerHTML = '<h1>AAAA</h1>';
+            //elemento.classList.toggle('dark')
+            //elemento.appendChild
+        }
+
+        const button = document.querySelector('button');
+        //button.addEventListener('click', () => alert('Hola'));
+        button.addEventListener('click', () => alert('Hola'));
+        
+
+
+       //const alertar = () => alert('Hola');
+
+        button.addEventListener('mouseover', alertar);
+
+        function alertar() {
+            alert('Hola');
+        }
+
+        button.addEventListener('click', () => alert('Hola'))
+        const num = 9;
+
+        document.querySelector('.algo').innerHTML = '<div><h4>dgdggf</h4></div>'
+
+
+        /*
+
+                try {
+            elemento.textContent = 'Hola';
+        } catch (e) {
+            console.log('Sala excepción' + e)
+        }
+*/
+
+
+    </script>
+
+</body>
+
+</html>
